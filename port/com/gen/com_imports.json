@@ -1,0 +1,605 @@
+{
+ "schema": "enclave-port-com-imports/1",
+ "generated_from": "port/com/include/com_guest.h COM_METHOD_LIST(X)",
+ "dll": "com32",
+ "naming": {
+  "import_name": "<Interface>_<Method>",
+  "c_stub": "win_com32_<Interface>_<Method>",
+  "thunk_address": "SREC_THUNK_BASE + index*SREC_THUNK_STRIDE",
+  "resolved_by": "com_guest_thunk_addr() scans g_import_tables by name"
+ },
+ "count": 113,
+ "imports": [
+  {
+   "name": "IUnknown_QueryInterface",
+   "symbol": "win_com32_IUnknown_QueryInterface",
+   "handler": "win_com32_IUnknown_QueryInterface"
+  },
+  {
+   "name": "IUnknown_AddRef",
+   "symbol": "win_com32_IUnknown_AddRef",
+   "handler": "win_com32_IUnknown_AddRef"
+  },
+  {
+   "name": "IUnknown_Release",
+   "symbol": "win_com32_IUnknown_Release",
+   "handler": "win_com32_IUnknown_Release"
+  },
+  {
+   "name": "IDirectInput_CreateDevice",
+   "symbol": "win_com32_IDirectInput_CreateDevice",
+   "handler": "win_com32_IDirectInput_CreateDevice"
+  },
+  {
+   "name": "IDirectInput_EnumDevices",
+   "symbol": "win_com32_IDirectInput_EnumDevices",
+   "handler": "win_com32_IDirectInput_EnumDevices"
+  },
+  {
+   "name": "IDirectInput_GetDeviceStatus",
+   "symbol": "win_com32_IDirectInput_GetDeviceStatus",
+   "handler": "win_com32_IDirectInput_GetDeviceStatus"
+  },
+  {
+   "name": "IDirectInput_RunControlPanel",
+   "symbol": "win_com32_IDirectInput_RunControlPanel",
+   "handler": "win_com32_IDirectInput_RunControlPanel"
+  },
+  {
+   "name": "IDirectInput_Initialize",
+   "symbol": "win_com32_IDirectInput_Initialize",
+   "handler": "win_com32_IDirectInput_Initialize"
+  },
+  {
+   "name": "IDirectInput_CreateDeviceEx",
+   "symbol": "win_com32_IDirectInput_CreateDeviceEx",
+   "handler": "win_com32_IDirectInput_CreateDeviceEx"
+  },
+  {
+   "name": "IDirectInput8_FindDevice",
+   "symbol": "win_com32_IDirectInput8_FindDevice",
+   "handler": "win_com32_IDirectInput8_FindDevice"
+  },
+  {
+   "name": "IDirectInput8_EnumDevicesBySemantics",
+   "symbol": "win_com32_IDirectInput8_EnumDevicesBySemantics",
+   "handler": "win_com32_IDirectInput8_EnumDevicesBySemantics"
+  },
+  {
+   "name": "IDirectInput8_ConfigureDevices",
+   "symbol": "win_com32_IDirectInput8_ConfigureDevices",
+   "handler": "win_com32_IDirectInput8_ConfigureDevices"
+  },
+  {
+   "name": "IDirectInputDevice8_GetCapabilities",
+   "symbol": "win_com32_IDirectInputDevice8_GetCapabilities",
+   "handler": "win_com32_IDirectInputDevice8_GetCapabilities"
+  },
+  {
+   "name": "IDirectInputDevice8_EnumObjects",
+   "symbol": "win_com32_IDirectInputDevice8_EnumObjects",
+   "handler": "win_com32_IDirectInputDevice8_EnumObjects"
+  },
+  {
+   "name": "IDirectInputDevice8_GetProperty",
+   "symbol": "win_com32_IDirectInputDevice8_GetProperty",
+   "handler": "win_com32_IDirectInputDevice8_GetProperty"
+  },
+  {
+   "name": "IDirectInputDevice8_SetProperty",
+   "symbol": "win_com32_IDirectInputDevice8_SetProperty",
+   "handler": "win_com32_IDirectInputDevice8_SetProperty"
+  },
+  {
+   "name": "IDirectInputDevice8_Acquire",
+   "symbol": "win_com32_IDirectInputDevice8_Acquire",
+   "handler": "win_com32_IDirectInputDevice8_Acquire"
+  },
+  {
+   "name": "IDirectInputDevice8_Unacquire",
+   "symbol": "win_com32_IDirectInputDevice8_Unacquire",
+   "handler": "win_com32_IDirectInputDevice8_Unacquire"
+  },
+  {
+   "name": "IDirectInputDevice8_GetDeviceState",
+   "symbol": "win_com32_IDirectInputDevice8_GetDeviceState",
+   "handler": "win_com32_IDirectInputDevice8_GetDeviceState"
+  },
+  {
+   "name": "IDirectInputDevice8_GetDeviceData",
+   "symbol": "win_com32_IDirectInputDevice8_GetDeviceData",
+   "handler": "win_com32_IDirectInputDevice8_GetDeviceData"
+  },
+  {
+   "name": "IDirectInputDevice8_SetDataFormat",
+   "symbol": "win_com32_IDirectInputDevice8_SetDataFormat",
+   "handler": "win_com32_IDirectInputDevice8_SetDataFormat"
+  },
+  {
+   "name": "IDirectInputDevice8_SetEventNotification",
+   "symbol": "win_com32_IDirectInputDevice8_SetEventNotification",
+   "handler": "win_com32_IDirectInputDevice8_SetEventNotification"
+  },
+  {
+   "name": "IDirectInputDevice8_SetCooperativeLevel",
+   "symbol": "win_com32_IDirectInputDevice8_SetCooperativeLevel",
+   "handler": "win_com32_IDirectInputDevice8_SetCooperativeLevel"
+  },
+  {
+   "name": "IDirectInputDevice8_GetObjectInfo",
+   "symbol": "win_com32_IDirectInputDevice8_GetObjectInfo",
+   "handler": "win_com32_IDirectInputDevice8_GetObjectInfo"
+  },
+  {
+   "name": "IDirectInputDevice8_GetDeviceInfo",
+   "symbol": "win_com32_IDirectInputDevice8_GetDeviceInfo",
+   "handler": "win_com32_IDirectInputDevice8_GetDeviceInfo"
+  },
+  {
+   "name": "IDirectInputDevice8_RunControlPanel",
+   "symbol": "win_com32_IDirectInputDevice8_RunControlPanel",
+   "handler": "win_com32_IDirectInputDevice8_RunControlPanel"
+  },
+  {
+   "name": "IDirectInputDevice8_Initialize",
+   "symbol": "win_com32_IDirectInputDevice8_Initialize",
+   "handler": "win_com32_IDirectInputDevice8_Initialize"
+  },
+  {
+   "name": "IDirectInputDevice8_CreateEffect",
+   "symbol": "win_com32_IDirectInputDevice8_CreateEffect",
+   "handler": "win_com32_IDirectInputDevice8_CreateEffect"
+  },
+  {
+   "name": "IDirectInputDevice8_EnumEffects",
+   "symbol": "win_com32_IDirectInputDevice8_EnumEffects",
+   "handler": "win_com32_IDirectInputDevice8_EnumEffects"
+  },
+  {
+   "name": "IDirectInputDevice8_GetEffectInfo",
+   "symbol": "win_com32_IDirectInputDevice8_GetEffectInfo",
+   "handler": "win_com32_IDirectInputDevice8_GetEffectInfo"
+  },
+  {
+   "name": "IDirectInputDevice8_GetForceFeedbackState",
+   "symbol": "win_com32_IDirectInputDevice8_GetForceFeedbackState",
+   "handler": "win_com32_IDirectInputDevice8_GetForceFeedbackState"
+  },
+  {
+   "name": "IDirectInputDevice8_SendForceFeedbackCommand",
+   "symbol": "win_com32_IDirectInputDevice8_SendForceFeedbackCommand",
+   "handler": "win_com32_IDirectInputDevice8_SendForceFeedbackCommand"
+  },
+  {
+   "name": "IDirectInputDevice8_EnumCreatedEffectObjects",
+   "symbol": "win_com32_IDirectInputDevice8_EnumCreatedEffectObjects",
+   "handler": "win_com32_IDirectInputDevice8_EnumCreatedEffectObjects"
+  },
+  {
+   "name": "IDirectInputDevice8_Escape",
+   "symbol": "win_com32_IDirectInputDevice8_Escape",
+   "handler": "win_com32_IDirectInputDevice8_Escape"
+  },
+  {
+   "name": "IDirectInputDevice8_Poll",
+   "symbol": "win_com32_IDirectInputDevice8_Poll",
+   "handler": "win_com32_IDirectInputDevice8_Poll"
+  },
+  {
+   "name": "IDirectInputDevice8_SendDeviceData",
+   "symbol": "win_com32_IDirectInputDevice8_SendDeviceData",
+   "handler": "win_com32_IDirectInputDevice8_SendDeviceData"
+  },
+  {
+   "name": "IDirectInputDevice8_EnumEffectsInFile",
+   "symbol": "win_com32_IDirectInputDevice8_EnumEffectsInFile",
+   "handler": "win_com32_IDirectInputDevice8_EnumEffectsInFile"
+  },
+  {
+   "name": "IDirectInputDevice8_WriteEffectToFile",
+   "symbol": "win_com32_IDirectInputDevice8_WriteEffectToFile",
+   "handler": "win_com32_IDirectInputDevice8_WriteEffectToFile"
+  },
+  {
+   "name": "IDirectInputDevice8_BuildActionMap",
+   "symbol": "win_com32_IDirectInputDevice8_BuildActionMap",
+   "handler": "win_com32_IDirectInputDevice8_BuildActionMap"
+  },
+  {
+   "name": "IDirectInputDevice8_SetActionMap",
+   "symbol": "win_com32_IDirectInputDevice8_SetActionMap",
+   "handler": "win_com32_IDirectInputDevice8_SetActionMap"
+  },
+  {
+   "name": "IDirectInputDevice8_GetImageInfo",
+   "symbol": "win_com32_IDirectInputDevice8_GetImageInfo",
+   "handler": "win_com32_IDirectInputDevice8_GetImageInfo"
+  },
+  {
+   "name": "IDirectSound8_CreateSoundBuffer",
+   "symbol": "win_com32_IDirectSound8_CreateSoundBuffer",
+   "handler": "win_com32_IDirectSound8_CreateSoundBuffer"
+  },
+  {
+   "name": "IDirectSound8_GetCaps",
+   "symbol": "win_com32_IDirectSound8_GetCaps",
+   "handler": "win_com32_IDirectSound8_GetCaps"
+  },
+  {
+   "name": "IDirectSound8_DuplicateSoundBuffer",
+   "symbol": "win_com32_IDirectSound8_DuplicateSoundBuffer",
+   "handler": "win_com32_IDirectSound8_DuplicateSoundBuffer"
+  },
+  {
+   "name": "IDirectSound8_SetCooperativeLevel",
+   "symbol": "win_com32_IDirectSound8_SetCooperativeLevel",
+   "handler": "win_com32_IDirectSound8_SetCooperativeLevel"
+  },
+  {
+   "name": "IDirectSound8_Compact",
+   "symbol": "win_com32_IDirectSound8_Compact",
+   "handler": "win_com32_IDirectSound8_Compact"
+  },
+  {
+   "name": "IDirectSound8_GetSpeakerConfig",
+   "symbol": "win_com32_IDirectSound8_GetSpeakerConfig",
+   "handler": "win_com32_IDirectSound8_GetSpeakerConfig"
+  },
+  {
+   "name": "IDirectSound8_SetSpeakerConfig",
+   "symbol": "win_com32_IDirectSound8_SetSpeakerConfig",
+   "handler": "win_com32_IDirectSound8_SetSpeakerConfig"
+  },
+  {
+   "name": "IDirectSound8_Initialize",
+   "symbol": "win_com32_IDirectSound8_Initialize",
+   "handler": "win_com32_IDirectSound8_Initialize"
+  },
+  {
+   "name": "IDirectSoundBuffer8_GetCaps",
+   "symbol": "win_com32_IDirectSoundBuffer8_GetCaps",
+   "handler": "win_com32_IDirectSoundBuffer8_GetCaps"
+  },
+  {
+   "name": "IDirectSoundBuffer8_GetCurrentPosition",
+   "symbol": "win_com32_IDirectSoundBuffer8_GetCurrentPosition",
+   "handler": "win_com32_IDirectSoundBuffer8_GetCurrentPosition"
+  },
+  {
+   "name": "IDirectSoundBuffer8_GetFormat",
+   "symbol": "win_com32_IDirectSoundBuffer8_GetFormat",
+   "handler": "win_com32_IDirectSoundBuffer8_GetFormat"
+  },
+  {
+   "name": "IDirectSoundBuffer8_GetVolume",
+   "symbol": "win_com32_IDirectSoundBuffer8_GetVolume",
+   "handler": "win_com32_IDirectSoundBuffer8_GetVolume"
+  },
+  {
+   "name": "IDirectSoundBuffer8_GetPan",
+   "symbol": "win_com32_IDirectSoundBuffer8_GetPan",
+   "handler": "win_com32_IDirectSoundBuffer8_GetPan"
+  },
+  {
+   "name": "IDirectSoundBuffer8_GetFrequency",
+   "symbol": "win_com32_IDirectSoundBuffer8_GetFrequency",
+   "handler": "win_com32_IDirectSoundBuffer8_GetFrequency"
+  },
+  {
+   "name": "IDirectSoundBuffer8_GetStatus",
+   "symbol": "win_com32_IDirectSoundBuffer8_GetStatus",
+   "handler": "win_com32_IDirectSoundBuffer8_GetStatus"
+  },
+  {
+   "name": "IDirectSoundBuffer8_Initialize",
+   "symbol": "win_com32_IDirectSoundBuffer8_Initialize",
+   "handler": "win_com32_IDirectSoundBuffer8_Initialize"
+  },
+  {
+   "name": "IDirectSoundBuffer8_Lock",
+   "symbol": "win_com32_IDirectSoundBuffer8_Lock",
+   "handler": "win_com32_IDirectSoundBuffer8_Lock"
+  },
+  {
+   "name": "IDirectSoundBuffer8_Play",
+   "symbol": "win_com32_IDirectSoundBuffer8_Play",
+   "handler": "win_com32_IDirectSoundBuffer8_Play"
+  },
+  {
+   "name": "IDirectSoundBuffer8_SetCurrentPosition",
+   "symbol": "win_com32_IDirectSoundBuffer8_SetCurrentPosition",
+   "handler": "win_com32_IDirectSoundBuffer8_SetCurrentPosition"
+  },
+  {
+   "name": "IDirectSoundBuffer8_SetFormat",
+   "symbol": "win_com32_IDirectSoundBuffer8_SetFormat",
+   "handler": "win_com32_IDirectSoundBuffer8_SetFormat"
+  },
+  {
+   "name": "IDirectSoundBuffer8_SetVolume",
+   "symbol": "win_com32_IDirectSoundBuffer8_SetVolume",
+   "handler": "win_com32_IDirectSoundBuffer8_SetVolume"
+  },
+  {
+   "name": "IDirectSoundBuffer8_SetPan",
+   "symbol": "win_com32_IDirectSoundBuffer8_SetPan",
+   "handler": "win_com32_IDirectSoundBuffer8_SetPan"
+  },
+  {
+   "name": "IDirectSoundBuffer8_SetFrequency",
+   "symbol": "win_com32_IDirectSoundBuffer8_SetFrequency",
+   "handler": "win_com32_IDirectSoundBuffer8_SetFrequency"
+  },
+  {
+   "name": "IDirectSoundBuffer8_Stop",
+   "symbol": "win_com32_IDirectSoundBuffer8_Stop",
+   "handler": "win_com32_IDirectSoundBuffer8_Stop"
+  },
+  {
+   "name": "IDirectSoundBuffer8_Unlock",
+   "symbol": "win_com32_IDirectSoundBuffer8_Unlock",
+   "handler": "win_com32_IDirectSoundBuffer8_Unlock"
+  },
+  {
+   "name": "IDirectSoundBuffer8_GetObjectInPath",
+   "symbol": "win_com32_IDirectSoundBuffer8_GetObjectInPath",
+   "handler": "win_com32_IDirectSoundBuffer8_GetObjectInPath"
+  },
+  {
+   "name": "IDirectSound3DListener_GetAllParameters",
+   "symbol": "win_com32_IDirectSound3DListener_GetAllParameters",
+   "handler": "win_com32_IDirectSound3DListener_GetAllParameters"
+  },
+  {
+   "name": "IDirectSound3DListener_SetAllParameters",
+   "symbol": "win_com32_IDirectSound3DListener_SetAllParameters",
+   "handler": "win_com32_IDirectSound3DListener_SetAllParameters"
+  },
+  {
+   "name": "IDirectSound3DListener_GetDistanceFactor",
+   "symbol": "win_com32_IDirectSound3DListener_GetDistanceFactor",
+   "handler": "win_com32_IDirectSound3DListener_GetDistanceFactor"
+  },
+  {
+   "name": "IDirectSound3DListener_SetDistanceFactor",
+   "symbol": "win_com32_IDirectSound3DListener_SetDistanceFactor",
+   "handler": "win_com32_IDirectSound3DListener_SetDistanceFactor"
+  },
+  {
+   "name": "IDirectSound3DListener_GetDopplerFactor",
+   "symbol": "win_com32_IDirectSound3DListener_GetDopplerFactor",
+   "handler": "win_com32_IDirectSound3DListener_GetDopplerFactor"
+  },
+  {
+   "name": "IDirectSound3DListener_SetDopplerFactor",
+   "symbol": "win_com32_IDirectSound3DListener_SetDopplerFactor",
+   "handler": "win_com32_IDirectSound3DListener_SetDopplerFactor"
+  },
+  {
+   "name": "IDirectSound3DListener_GetOrientation",
+   "symbol": "win_com32_IDirectSound3DListener_GetOrientation",
+   "handler": "win_com32_IDirectSound3DListener_GetOrientation"
+  },
+  {
+   "name": "IDirectSound3DListener_SetOrientation",
+   "symbol": "win_com32_IDirectSound3DListener_SetOrientation",
+   "handler": "win_com32_IDirectSound3DListener_SetOrientation"
+  },
+  {
+   "name": "IDirectSound3DListener_GetPosition",
+   "symbol": "win_com32_IDirectSound3DListener_GetPosition",
+   "handler": "win_com32_IDirectSound3DListener_GetPosition"
+  },
+  {
+   "name": "IDirectSound3DListener_SetPosition",
+   "symbol": "win_com32_IDirectSound3DListener_SetPosition",
+   "handler": "win_com32_IDirectSound3DListener_SetPosition"
+  },
+  {
+   "name": "IDirectSound3DListener_GetRolloffFactor",
+   "symbol": "win_com32_IDirectSound3DListener_GetRolloffFactor",
+   "handler": "win_com32_IDirectSound3DListener_GetRolloffFactor"
+  },
+  {
+   "name": "IDirectSound3DListener_SetRolloffFactor",
+   "symbol": "win_com32_IDirectSound3DListener_SetRolloffFactor",
+   "handler": "win_com32_IDirectSound3DListener_SetRolloffFactor"
+  },
+  {
+   "name": "IDirectSound3DListener_GetVelocity",
+   "symbol": "win_com32_IDirectSound3DListener_GetVelocity",
+   "handler": "win_com32_IDirectSound3DListener_GetVelocity"
+  },
+  {
+   "name": "IDirectSound3DListener_SetVelocity",
+   "symbol": "win_com32_IDirectSound3DListener_SetVelocity",
+   "handler": "win_com32_IDirectSound3DListener_SetVelocity"
+  },
+  {
+   "name": "IDirectSound3DListener_CommitDeferredSettings",
+   "symbol": "win_com32_IDirectSound3DListener_CommitDeferredSettings",
+   "handler": "win_com32_IDirectSound3DListener_CommitDeferredSettings"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetAllParameters",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetAllParameters",
+   "handler": "win_com32_IDirectSound3DBuffer_GetAllParameters"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetConeAngles",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetConeAngles",
+   "handler": "win_com32_IDirectSound3DBuffer_GetConeAngles"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetConeOrientation",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetConeOrientation",
+   "handler": "win_com32_IDirectSound3DBuffer_GetConeOrientation"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetConeOutsideVolume",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetConeOutsideVolume",
+   "handler": "win_com32_IDirectSound3DBuffer_GetConeOutsideVolume"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetMaxDistance",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetMaxDistance",
+   "handler": "win_com32_IDirectSound3DBuffer_GetMaxDistance"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetMinDistance",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetMinDistance",
+   "handler": "win_com32_IDirectSound3DBuffer_GetMinDistance"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetMode",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetMode",
+   "handler": "win_com32_IDirectSound3DBuffer_GetMode"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetPosition",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetPosition",
+   "handler": "win_com32_IDirectSound3DBuffer_GetPosition"
+  },
+  {
+   "name": "IDirectSound3DBuffer_GetVelocity",
+   "symbol": "win_com32_IDirectSound3DBuffer_GetVelocity",
+   "handler": "win_com32_IDirectSound3DBuffer_GetVelocity"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetAllParameters",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetAllParameters",
+   "handler": "win_com32_IDirectSound3DBuffer_SetAllParameters"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetConeAngles",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetConeAngles",
+   "handler": "win_com32_IDirectSound3DBuffer_SetConeAngles"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetConeOrientation",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetConeOrientation",
+   "handler": "win_com32_IDirectSound3DBuffer_SetConeOrientation"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetConeOutsideVolume",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetConeOutsideVolume",
+   "handler": "win_com32_IDirectSound3DBuffer_SetConeOutsideVolume"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetMaxDistance",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetMaxDistance",
+   "handler": "win_com32_IDirectSound3DBuffer_SetMaxDistance"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetMinDistance",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetMinDistance",
+   "handler": "win_com32_IDirectSound3DBuffer_SetMinDistance"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetMode",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetMode",
+   "handler": "win_com32_IDirectSound3DBuffer_SetMode"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetPosition",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetPosition",
+   "handler": "win_com32_IDirectSound3DBuffer_SetPosition"
+  },
+  {
+   "name": "IDirectSound3DBuffer_SetVelocity",
+   "symbol": "win_com32_IDirectSound3DBuffer_SetVelocity",
+   "handler": "win_com32_IDirectSound3DBuffer_SetVelocity"
+  },
+  {
+   "name": "IDirect3D8_RegisterSoftwareDevice",
+   "symbol": "win_com32_IDirect3D8_RegisterSoftwareDevice",
+   "handler": "win_com32_IDirect3D8_RegisterSoftwareDevice"
+  },
+  {
+   "name": "IDirect3D8_GetAdapterCount",
+   "symbol": "win_com32_IDirect3D8_GetAdapterCount",
+   "handler": "win_com32_IDirect3D8_GetAdapterCount"
+  },
+  {
+   "name": "IDirect3D8_GetAdapterIdentifier",
+   "symbol": "win_com32_IDirect3D8_GetAdapterIdentifier",
+   "handler": "win_com32_IDirect3D8_GetAdapterIdentifier"
+  },
+  {
+   "name": "IDirect3D8_GetAdapterModeCount",
+   "symbol": "win_com32_IDirect3D8_GetAdapterModeCount",
+   "handler": "win_com32_IDirect3D8_GetAdapterModeCount"
+  },
+  {
+   "name": "IDirect3D8_EnumAdapterModes",
+   "symbol": "win_com32_IDirect3D8_EnumAdapterModes",
+   "handler": "win_com32_IDirect3D8_EnumAdapterModes"
+  },
+  {
+   "name": "IDirect3D8_GetAdapterDisplayMode",
+   "symbol": "win_com32_IDirect3D8_GetAdapterDisplayMode",
+   "handler": "win_com32_IDirect3D8_GetAdapterDisplayMode"
+  },
+  {
+   "name": "IDirect3D8_CheckDeviceType",
+   "symbol": "win_com32_IDirect3D8_CheckDeviceType",
+   "handler": "win_com32_IDirect3D8_CheckDeviceType"
+  },
+  {
+   "name": "IDirect3D8_CheckDeviceFormat",
+   "symbol": "win_com32_IDirect3D8_CheckDeviceFormat",
+   "handler": "win_com32_IDirect3D8_CheckDeviceFormat"
+  },
+  {
+   "name": "IDirect3D8_CheckDeviceMultiSampleType",
+   "symbol": "win_com32_IDirect3D8_CheckDeviceMultiSampleType",
+   "handler": "win_com32_IDirect3D8_CheckDeviceMultiSampleType"
+  },
+  {
+   "name": "IDirect3D8_CheckDepthStencilMatch",
+   "symbol": "win_com32_IDirect3D8_CheckDepthStencilMatch",
+   "handler": "win_com32_IDirect3D8_CheckDepthStencilMatch"
+  },
+  {
+   "name": "IDirect3D8_GetDeviceCaps",
+   "symbol": "win_com32_IDirect3D8_GetDeviceCaps",
+   "handler": "win_com32_IDirect3D8_GetDeviceCaps"
+  },
+  {
+   "name": "IDirect3D8_GetAdapterMonitor",
+   "symbol": "win_com32_IDirect3D8_GetAdapterMonitor",
+   "handler": "win_com32_IDirect3D8_GetAdapterMonitor"
+  },
+  {
+   "name": "IDirect3D8_CreateDevice",
+   "symbol": "win_com32_IDirect3D8_CreateDevice",
+   "handler": "win_com32_IDirect3D8_CreateDevice"
+  }
+ ],
+ "superseded_missing_stubs": [
+  {
+   "symbol": "win_dinput_DirectInputCreateA",
+   "import": "dinput!DirectInputCreateA"
+  },
+  {
+   "symbol": "win_dsound_ord_11",
+   "import": "dsound!#11 (DirectSoundCreate8)"
+  },
+  {
+   "symbol": "win_d3d8_Direct3DCreate8",
+   "import": "d3d8!Direct3DCreate8"
+  }
+ ],
+ "build": {
+  "add_sources": [
+   "port/com/src/com_guest.c",
+   "port/com/src/win_dinput.c",
+   "port/com/src/win_d3d8_head.c",
+   "port/com/src/win_dsound_head.c"
+  ],
+  "add_include_dirs": [
+   "port/com/include"
+  ],
+  "note": "win_dsound_head.c duplicates port/audio/src/win_dsound.c; link exactly one of them."
+ }
+}

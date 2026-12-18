@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Enclave static-recompilation port: Android envelope.
+
+  The APK is assembled without Gradle (aapt2 + javac + d8 + zipalign +
+  apksigner, see tools/build_apk.py), so this file is the single source of
+  truth for the package identity and the component declarations.
+
+  Notes
+    * the package name is used verbatim by the JNI C code:
+      Java_org_enclave_port_EnclaveNative_* / ..._EnclaveSurface_* /
+      ..._EnclaveInput_*. Renaming it requires renaming the C functions.
+    * the game data lives in /storage/emulated/0/Android/data/org.enclave.port/files/game,
+      which the app owns; no permission is needed for that path itself.  The one
+      exception is the development workflow: `adb push` writes as the shell uid and
+      Android 11+ hides shell-owned files from the app even in its own Android/data
+      tree, so a dev build declares MANAGE_EXTERNAL_STORAGE and the tooling grants
+      it with `adb shell appops set org.enclave.port MANAGE_EXTERNAL_STORAGE allow`
+      (see port/work/refresh_device_data.py).  Shipping builds should drop it and
+      install the data by another route.
+    * extractNativeLibs="true" makes the platform unpack
+      lib/arm64-v8a/libenclave_port.so into the app's lib dir at install time,
+      so the library is not mapped straight out of a compressed APK.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.enclave.port">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+
+    <!-- Development-only: the game data is pushed with `adb push`, i.e. owned by
+         the shell uid, and since Android 11 the app cannot even SEE files in its
+         own Android/data directory that it did not create itself (measured
+         2026-11-28: dirExists=true but Enclave.exe exists/isFile/canRead=false).
+         All-files access makes the pushed tree readable, so the app can use the
+         external copy; grant it on a dev build with
+             adb shell appops set org.enclave.port MANAGE_EXTERNAL_STORAGE allow
+         and revoke with the same command and `deny`. -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+
+    <!-- Development-only: when the app-private game data has to be repaired on
+         the device (run-as is blocked by SELinux on some OEM builds), the PC
+         serves the missing bytes over `adb forward tcp:8765 tcp:8765` and the app
+         writes them into its own files dir (see port/work/serve_patch.py). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- The renderer backend (jni/render_gles.c) creates an OpenGL ES 3.0
+         context and asks for EGL_OPENGL_ES3_BIT, so ES3 is a hard
+         requirement. Everything else is optional so the APK installs on
+         phones, tablets and TV boxes without a gamepad or a touchscreen. -->
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+    <uses-feature android:name="android.hardware.opengles.aep"
+        android:required="false" />
+    <uses-feature android:name="android.hardware.touchscreen"
+        android:required="false" />
+    <uses-feature android:name="android.hardware.gamepad"
+        android:required="false" />
+
+    <application
+        android:label="@string/app_name"
+        android:hasCode="true"
+        android:extractNativeLibs="true"
+        android:hardwareAccelerated="true"
+        android:allowBackup="false"
+        android:debuggable="true"
+        android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+
+        <!-- Single activity. It is NOT a NativeActivity: the guest loop runs
+             for the whole process lifetime inside libenclave_port.so and the
+             surface/EGL lifecycle is owned by EnclaveSurface.java plus
+             render_gles.c, so a normal Java Activity stays in charge of the
+             UI thread and of the Android lifecycle callbacks. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="landscape"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

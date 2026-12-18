@@ -1,0 +1,1505 @@
+{
+ "counts": {
+  "lea": 121813,
+  "ret": 54185,
+  "mov": 717633,
+  "test": 87896,
+  "push": 292369,
+  "je": 72912,
+  "call": 171656,
+  "add": 74727,
+  "pop": 90554,
+  "dec": 13055,
+  "js": 353,
+  "jne": 41240,
+  "jmp": 73537,
+  "sub": 24210,
+  "xor": 30374,
+  "and": 17449,
+  "or": 11568,
+  "rep movsd": 2390,
+  "cmp": 61336,
+  "sete": 514,
+  "fild": 4567,
+  "fmul": 29405,
+  "fstp": 36707,
+  "jle": 7153,
+  "jl": 16558,
+  "nop": 4422,
+  "shr": 3946,
+  "jg": 2687,
+  "fld": 48326,
+  "fabs": 1270,
+  "fsin": 349,
+  "fadd": 12166,
+  "shl": 8128,
+  "inc": 16866,
+  "fsub": 7761,
+  "fchs": 1760,
+  "fsubr": 1196,
+  "movsx": 3430,
+  "jns": 617,
+  "jge": 5862,
+  "setl": 217,
+  "cdq": 1254,
+  "sar": 3181,
+  "fsubp": 1897,
+  "setne": 580,
+  "imul": 4646,
+  "fiadd": 75,
+  "neg": 2297,
+  "fcom": 1072,
+  "fnstsw": 6617,
+  "jp": 2489,
+  "fcompp": 288,
+  "fdiv": 1003,
+  "adc": 2813,
+  "faddp": 6910,
+  "fdivp": 289,
+  "idiv": 739,
+  "fst": 2248,
+  "sbb": 2056,
+  "fcomp": 5046,
+  "fistp": 1712,
+  "fidiv": 88,
+  "rep stosd": 505,
+  "rep stosb": 144,
+  "fxch": 4546,
+  "jb": 2941,
+  "movzx": 9857,
+  "jbe": 1373,
+  "ja": 1741,
+  "jae": 2461,
+  "setns": 8,
+  "cmc": 15,
+  "rep movsb": 408,
+  "rdtsc": 8,
+  "setge": 117,
+  "setle": 60,
+  "rcl": 8,
+  "div": 223,
+  "fmulp": 785,
+  "not": 654,
+  "fdivr": 603,
+  "in": 141,
+  "hlt": 33,
+  "cpuid": 29,
+  "lodsb": 26,
+  "lodsd": 24,
+  "scasb": 22,
+  "scasd": 13,
+  "int3": 379,
+  "leave": 2152,
+  "setg": 115,
+  "jnp": 905,
+  "retf": 44,
+  "fsqrt": 635,
+  "fcos": 290,
+  "cmpsd": 13,
+  "xchg": 195,
+  "fld1": 361,
+  "fpatan": 69,
+  "movsb": 30,
+  "daa": 25,
+  "repe cmpsd": 36,
+  "fdivrp": 62,
+  "insd": 17,
+  "popal": 12,
+  "bsf": 22,
+  "cld": 139,
+  "fnclex": 26,
+  "jecxz": 39,
+  "repne scasb": 24,
+  "repe cmpsb": 102,
+  "fldz": 643,
+  "rcr": 124,
+  "mul": 117,
+  "wait": 382,
+  "fnstcw": 145,
+  "fyl2x": 101,
+  "fnsave": 19,
+  "frstor": 18,
+  "frndint": 86,
+  "sahf": 359,
+  "std": 91,
+  "fldpi": 15,
+  "loopne": 18,
+  "cli": 19,
+  "enter": 32,
+  "fldl2e": 33,
+  "fscale": 67,
+  "fldln2": 50,
+  "ftst": 36,
+  "fldlg2": 42,
+  "f2xm1": 41,
+  "fldcw": 315,
+  "fxam": 27,
+  "rol": 88,
+  "xlatb": 48,
+  "shld": 73,
+  "ror": 42,
+  "pushal": 21,
+  "fninit": 8,
+  "stosd": 113,
+  "movsd": 534,
+  "movsw": 20,
+  "bts": 16,
+  "bt": 16,
+  "lahf": 23,
+  "cmpsb": 17,
+  "loop": 20,
+  "int": 158,
+  "fprem": 57,
+  "fnstenv": 19,
+  "fldenv": 18,
+  "fprem1": 18,
+  "fptan": 14,
+  "stosb": 45,
+  "lock inc": 16,
+  "lock dec": 32,
+  "bswap": 13,
+  "insb": 31,
+  "jno": 26,
+  "aas": 23,
+  "aaa": 12,
+  "out": 80,
+  "lock add": 9,
+  "fist": 2,
+  "sti": 15,
+  "iretd": 15,
+  "cwde": 14,
+  "arpl": 20,
+  "outsb": 16,
+  "lcall": 19,
+  "fcmovne": 2,
+  "into": 19,
+  "fisub": 46,
+  "sets": 10,
+  "fisubr": 2,
+  "outsd": 18,
+  "das": 15,
+  "loope": 9,
+  "jo": 276,
+  "stosw": 6,
+  "clc": 23,
+  "repe cmpsw": 1,
+  "fimul": 167,
+  "int1": 20,
+  "rep stosw": 3,
+  "popfd": 17,
+  "fisttp": 7,
+  "sal": 6,
+  "fcompi": 8,
+  "fbld": 1,
+  "fsubrp": 29,
+  "aam": 21,
+  "shrd": 5,
+  "movups": 237,
+  "pushfd": 29,
+  "sldt": 2,
+  "bound": 7,
+  "les": 18,
+  "lds": 19,
+  "aad": 29,
+  "salc": 21,
+  "ljmp": 13,
+  "stc": 20,
+  "lar": 1,
+  "movaps": 694,
+  "sqrtps": 5,
+  "rsqrtps": 1,
+  "rcpps": 10,
+  "emms": 32,
+  "shufps": 430,
+  "cvtps2pi": 6,
+  "packssdw": 36,
+  "packuswb": 9,
+  "movd": 451,
+  "mulps": 508,
+  "movss": 340,
+  "addps": 338,
+  "movlps": 157,
+  "movhps": 145,
+  "movhlps": 29,
+  "setb": 2,
+  "bndstx": 1,
+  "prefetchw": 1,
+  "fcmovb": 1,
+  "lock or": 2,
+  "subps": 97,
+  "fidivr": 1,
+  "ffree": 16,
+  "ficomp": 1,
+  "punpcklbw": 16,
+  "invd": 1,
+  "sysret": 1,
+  "setp": 1,
+  "fcmovbe": 1,
+  "fsincos": 12,
+  "movq": 2593,
+  "pxor": 164,
+  "punpckhbw": 4,
+  "paddw": 75,
+  "psraw": 2,
+  "xorps": 64,
+  "mulss": 141,
+  "addss": 49,
+  "comiss": 12,
+  "rsqrtss": 14,
+  "subss": 26,
+  "rcpss": 6,
+  "unpcklps": 13,
+  "unpckhps": 4,
+  "andps": 69,
+  "cmove": 2,
+  "cmova": 2,
+  "cmovae": 2,
+  "cmpltss": 1,
+  "punpckhdq": 574,
+  "punpckldq": 552,
+  "pfmul": 1379,
+  "pfadd": 760,
+  "pfsub": 158,
+  "pfacc": 120,
+  "femms": 136,
+  "pfrsqrt": 27,
+  "pfcmpgt": 17,
+  "pfrsqit1": 27,
+  "pand": 101,
+  "pfrcpit2": 58,
+  "pfcmpge": 25,
+  "pfsubr": 34,
+  "packsswb": 2,
+  "pmovmskb": 8,
+  "psrlq": 102,
+  "pfrcp": 33,
+  "pfrcpit1": 31,
+  "psllq": 20,
+  "pswapd": 19,
+  "pfpnacc": 9,
+  "pfnacc": 7,
+  "pfcmpeq": 3,
+  "pi2fd": 17,
+  "por": 26,
+  "psubsw": 6,
+  "punpcklwd": 59,
+  "pmaddwd": 93,
+  "psllw": 3,
+  "punpckhwd": 58,
+  "paddd": 90,
+  "psrad": 81,
+  "andnps": 15,
+  "cmpleps": 4,
+  "movmskps": 5,
+  "cmpltps": 4,
+  "orps": 28,
+  "cvtpi2ps": 2,
+  "movlhps": 1,
+  "pslld": 22,
+  "cmpneqps": 4,
+  "cmpnleps": 5,
+  "cvtps2pd": 3,
+  "movapd": 19,
+  "mulpd": 20,
+  "subpd": 3,
+  "addpd": 7,
+  "andpd": 17,
+  "cvtpd2ps": 2,
+  "cmpnltps": 2,
+  "psubd": 27,
+  "pcmpgtd": 8,
+  "pfmin": 2,
+  "pandn": 13,
+  "pfmax": 2,
+  "psrld": 5,
+  "pcmpeqd": 10,
+  "pf2id": 10,
+  "pmullw": 24,
+  "psubw": 62,
+  "psrlw": 16,
+  "stmxcsr": 2,
+  "movlpd": 53,
+  "pextrw": 19,
+  "orpd": 5,
+  "mulsd": 39,
+  "psubq": 1,
+  "cvtdq2pd": 1,
+  "addsd": 35,
+  "subsd": 20,
+  "unpcklpd": 3,
+  "xorpd": 8,
+  "pinsrw": 5,
+  "cvtsd2si": 1,
+  "pshufd": 10,
+  "pmaxsw": 1,
+  "divsd": 1
+ },
+ "shapes": {
+  "lea": {
+   "rm": 121813
+  },
+  "ret": {
+   "": 28122,
+   "i": 26063
+  },
+  "mov": {
+   "mi": 67817,
+   "rr": 131073,
+   "rm": 323631,
+   "mr": 161026,
+   "ri": 34086
+  },
+  "test": {
+   "mi": 4592,
+   "rr": 70457,
+   "ri": 12455,
+   "mr": 392
+  },
+  "push": {
+   "r": 197961,
+   "i": 84513,
+   "m": 9895
+  },
+  "je": {
+   "i": 72912
+  },
+  "call": {
+   "i": 125359,
+   "r": 1583,
+   "m": 44714
+  },
+  "add": {
+   "ri": 57364,
+   "rr": 11860,
+   "rm": 2050,
+   "mr": 2557,
+   "mi": 896
+  },
+  "pop": {
+   "r": 90537,
+   "m": 17
+  },
+  "dec": {
+   "r": 11895,
+   "m": 1160
+  },
+  "js": {
+   "i": 353
+  },
+  "jne": {
+   "i": 41240
+  },
+  "jmp": {
+   "i": 69098,
+   "m": 4403,
+   "r": 36
+  },
+  "sub": {
+   "ri": 16841,
+   "rr": 6231,
+   "rm": 811,
+   "mi": 75,
+   "mr": 252
+  },
+  "xor": {
+   "rr": 29970,
+   "mr": 81,
+   "ri": 166,
+   "rm": 141,
+   "mi": 16
+  },
+  "and": {
+   "ri": 12613,
+   "mi": 2607,
+   "rr": 1647,
+   "rm": 235,
+   "mr": 347
+  },
+  "or": {
+   "ri": 4154,
+   "mi": 2361,
+   "mr": 948,
+   "rr": 3682,
+   "rm": 423
+  },
+  "rep movsd": {
+   "mm": 2390
+  },
+  "cmp": {
+   "rr": 21912,
+   "ri": 17982,
+   "mi": 8248,
+   "rm": 8025,
+   "mr": 5169
+  },
+  "sete": {
+   "r": 506,
+   "m": 8
+  },
+  "fild": {
+   "m": 4567
+  },
+  "fmul": {
+   "m": 23985,
+   "r": 5420
+  },
+  "fstp": {
+   "m": 30102,
+   "r": 6605
+  },
+  "jle": {
+   "i": 7153
+  },
+  "jl": {
+   "i": 16558
+  },
+  "nop": {
+   "": 4422
+  },
+  "shr": {
+   "ri": 3484,
+   "rr": 410,
+   "mi": 37,
+   "mr": 15
+  },
+  "jg": {
+   "i": 2687
+  },
+  "fld": {
+   "m": 41494,
+   "r": 6832
+  },
+  "fabs": {
+   "": 1270
+  },
+  "fsin": {
+   "": 349
+  },
+  "fadd": {
+   "rr": 580,
+   "m": 10293,
+   "r": 1293
+  },
+  "shl": {
+   "ri": 7333,
+   "rr": 757,
+   "mi": 35,
+   "mr": 3
+  },
+  "inc": {
+   "r": 14563,
+   "m": 2303
+  },
+  "fsub": {
+   "m": 6619,
+   "r": 1141,
+   "rr": 1
+  },
+  "fchs": {
+   "": 1760
+  },
+  "fsubr": {
+   "m": 920,
+   "r": 267,
+   "rr": 9
+  },
+  "movsx": {
+   "rm": 2495,
+   "rr": 935
+  },
+  "jns": {
+   "i": 617
+  },
+  "jge": {
+   "i": 5862
+  },
+  "setl": {
+   "r": 217
+  },
+  "cdq": {
+   "": 1254
+  },
+  "sar": {
+   "ri": 3065,
+   "mi": 22,
+   "rr": 92,
+   "mr": 2
+  },
+  "fsubp": {
+   "r": 1897
+  },
+  "setne": {
+   "r": 571,
+   "m": 9
+  },
+  "imul": {
+   "rri": 1477,
+   "rm": 1359,
+   "rr": 1605,
+   "r": 154,
+   "rmi": 37,
+   "m": 14
+  },
+  "fiadd": {
+   "m": 75
+  },
+  "neg": {
+   "r": 2290,
+   "m": 7
+  },
+  "fcom": {
+   "m": 1040,
+   "r": 32
+  },
+  "fnstsw": {
+   "r": 6492,
+   "m": 125
+  },
+  "jp": {
+   "i": 2489
+  },
+  "fcompp": {
+   "": 288
+  },
+  "fdiv": {
+   "m": 820,
+   "r": 179,
+   "rr": 4
+  },
+  "adc": {
+   "mr": 1545,
+   "rr": 584,
+   "ri": 269,
+   "rm": 412,
+   "mi": 3
+  },
+  "faddp": {
+   "r": 6910
+  },
+  "fdivp": {
+   "r": 289
+  },
+  "idiv": {
+   "r": 661,
+   "m": 78
+  },
+  "fst": {
+   "m": 2247,
+   "r": 1
+  },
+  "sbb": {
+   "rr": 1639,
+   "ri": 270,
+   "rm": 82,
+   "mr": 62,
+   "mi": 3
+  },
+  "fcomp": {
+   "m": 4472,
+   "r": 574
+  },
+  "fistp": {
+   "m": 1712
+  },
+  "fidiv": {
+   "m": 88
+  },
+  "rep stosd": {
+   "mr": 505
+  },
+  "rep stosb": {
+   "mr": 144
+  },
+  "fxch": {
+   "rr": 4546
+  },
+  "jb": {
+   "i": 2941
+  },
+  "movzx": {
+   "rm": 7977,
+   "rr": 1880
+  },
+  "jbe": {
+   "i": 1373
+  },
+  "ja": {
+   "i": 1741
+  },
+  "jae": {
+   "i": 2461
+  },
+  "setns": {
+   "r": 8
+  },
+  "cmc": {
+   "": 15
+  },
+  "rep movsb": {
+   "mm": 408
+  },
+  "rdtsc": {
+   "": 8
+  },
+  "setge": {
+   "r": 117
+  },
+  "setle": {
+   "r": 60
+  },
+  "rcl": {
+   "mi": 4,
+   "mr": 4
+  },
+  "div": {
+   "r": 176,
+   "m": 47
+  },
+  "fmulp": {
+   "r": 785
+  },
+  "not": {
+   "r": 645,
+   "m": 9
+  },
+  "fdivr": {
+   "m": 506,
+   "r": 96,
+   "rr": 1
+  },
+  "in": {
+   "ri": 43,
+   "rr": 98
+  },
+  "hlt": {
+   "": 33
+  },
+  "cpuid": {
+   "": 29
+  },
+  "lodsb": {
+   "rm": 26
+  },
+  "lodsd": {
+   "rm": 24
+  },
+  "scasb": {
+   "rm": 22
+  },
+  "scasd": {
+   "rm": 13
+  },
+  "int3": {
+   "": 379
+  },
+  "leave": {
+   "": 2152
+  },
+  "setg": {
+   "r": 113,
+   "m": 2
+  },
+  "jnp": {
+   "i": 905
+  },
+  "retf": {
+   "": 22,
+   "i": 22
+  },
+  "fsqrt": {
+   "": 635
+  },
+  "fcos": {
+   "": 290
+  },
+  "cmpsd": {
+   "mm": 13
+  },
+  "xchg": {
+   "rr": 140,
+   "mr": 55
+  },
+  "fld1": {
+   "": 361
+  },
+  "fpatan": {
+   "": 69
+  },
+  "movsb": {
+   "mm": 30
+  },
+  "daa": {
+   "": 25
+  },
+  "repe cmpsd": {
+   "mm": 36
+  },
+  "fdivrp": {
+   "r": 62
+  },
+  "insd": {
+   "mr": 17
+  },
+  "popal": {
+   "": 12
+  },
+  "bsf": {
+   "rr": 22
+  },
+  "cld": {
+   "": 139
+  },
+  "fnclex": {
+   "": 26
+  },
+  "jecxz": {
+   "i": 39
+  },
+  "repne scasb": {
+   "rm": 24
+  },
+  "repe cmpsb": {
+   "mm": 102
+  },
+  "fldz": {
+   "": 643
+  },
+  "rcr": {
+   "ri": 120,
+   "mi": 3,
+   "mr": 1
+  },
+  "mul": {
+   "m": 66,
+   "r": 51
+  },
+  "wait": {
+   "": 382
+  },
+  "fnstcw": {
+   "m": 145
+  },
+  "fyl2x": {
+   "": 101
+  },
+  "fnsave": {
+   "m": 19
+  },
+  "frstor": {
+   "m": 18
+  },
+  "frndint": {
+   "": 86
+  },
+  "sahf": {
+   "": 359
+  },
+  "std": {
+   "": 91
+  },
+  "fldpi": {
+   "": 15
+  },
+  "loopne": {
+   "i": 18
+  },
+  "cli": {
+   "": 19
+  },
+  "enter": {
+   "ii": 32
+  },
+  "fldl2e": {
+   "": 33
+  },
+  "fscale": {
+   "": 67
+  },
+  "fldln2": {
+   "": 50
+  },
+  "ftst": {
+   "": 36
+  },
+  "fldlg2": {
+   "": 42
+  },
+  "f2xm1": {
+   "": 41
+  },
+  "fldcw": {
+   "m": 315
+  },
+  "fxam": {
+   "": 27
+  },
+  "rol": {
+   "ri": 46,
+   "mi": 30,
+   "mr": 12
+  },
+  "xlatb": {
+   "": 48
+  },
+  "shld": {
+   "rri": 71,
+   "rrr": 2
+  },
+  "ror": {
+   "mi": 29,
+   "ri": 6,
+   "mr": 6,
+   "rr": 1
+  },
+  "pushal": {
+   "": 21
+  },
+  "fninit": {
+   "": 8
+  },
+  "stosd": {
+   "mr": 113
+  },
+  "movsd": {
+   "mm": 520,
+   "rr": 14
+  },
+  "movsw": {
+   "mm": 20
+  },
+  "bts": {
+   "mr": 16
+  },
+  "bt": {
+   "mr": 16
+  },
+  "lahf": {
+   "": 23
+  },
+  "cmpsb": {
+   "mm": 17
+  },
+  "loop": {
+   "i": 20
+  },
+  "int": {
+   "i": 158
+  },
+  "fprem": {
+   "": 57
+  },
+  "fnstenv": {
+   "m": 19
+  },
+  "fldenv": {
+   "m": 18
+  },
+  "fprem1": {
+   "": 18
+  },
+  "fptan": {
+   "": 14
+  },
+  "stosb": {
+   "mr": 45
+  },
+  "lock inc": {
+   "m": 16
+  },
+  "lock dec": {
+   "m": 32
+  },
+  "bswap": {
+   "r": 13
+  },
+  "insb": {
+   "mr": 31
+  },
+  "jno": {
+   "i": 26
+  },
+  "aas": {
+   "": 23
+  },
+  "aaa": {
+   "": 12
+  },
+  "out": {
+   "rr": 35,
+   "ir": 45
+  },
+  "lock add": {
+   "mr": 4,
+   "rm": 5
+  },
+  "fist": {
+   "m": 2
+  },
+  "sti": {
+   "": 15
+  },
+  "iretd": {
+   "": 15
+  },
+  "cwde": {
+   "": 14
+  },
+  "arpl": {
+   "mr": 19,
+   "rr": 1
+  },
+  "outsb": {
+   "rm": 16
+  },
+  "lcall": {
+   "ii": 19
+  },
+  "fcmovne": {
+   "rr": 2
+  },
+  "into": {
+   "": 19
+  },
+  "fisub": {
+   "m": 46
+  },
+  "sets": {
+   "r": 10
+  },
+  "fisubr": {
+   "m": 2
+  },
+  "outsd": {
+   "rm": 18
+  },
+  "das": {
+   "": 15
+  },
+  "loope": {
+   "i": 9
+  },
+  "jo": {
+   "i": 276
+  },
+  "stosw": {
+   "mr": 6
+  },
+  "clc": {
+   "": 23
+  },
+  "repe cmpsw": {
+   "mm": 1
+  },
+  "fimul": {
+   "m": 167
+  },
+  "int1": {
+   "": 20
+  },
+  "rep stosw": {
+   "mr": 3
+  },
+  "popfd": {
+   "": 17
+  },
+  "fisttp": {
+   "m": 7
+  },
+  "sal": {
+   "rr": 1,
+   "mi": 3,
+   "ri": 1,
+   "mr": 1
+  },
+  "fcompi": {
+   "r": 8
+  },
+  "fbld": {
+   "m": 1
+  },
+  "fsubrp": {
+   "r": 29
+  },
+  "aam": {
+   "i": 21
+  },
+  "shrd": {
+   "rrr": 4,
+   "rri": 1
+  },
+  "movups": {
+   "rm": 164,
+   "rr": 23,
+   "mr": 50
+  },
+  "pushfd": {
+   "": 29
+  },
+  "sldt": {
+   "m": 2
+  },
+  "bound": {
+   "rm": 7
+  },
+  "les": {
+   "rm": 18
+  },
+  "lds": {
+   "rm": 19
+  },
+  "aad": {
+   "i": 29
+  },
+  "salc": {
+   "": 21
+  },
+  "ljmp": {
+   "ii": 13
+  },
+  "stc": {
+   "": 20
+  },
+  "lar": {
+   "rm": 1
+  },
+  "movaps": {
+   "rm": 210,
+   "mr": 127,
+   "rr": 357
+  },
+  "sqrtps": {
+   "rr": 5
+  },
+  "rsqrtps": {
+   "rr": 1
+  },
+  "rcpps": {
+   "rr": 10
+  },
+  "emms": {
+   "": 32
+  },
+  "shufps": {
+   "rri": 430
+  },
+  "cvtps2pi": {
+   "rr": 6
+  },
+  "packssdw": {
+   "rr": 36
+  },
+  "packuswb": {
+   "rr": 9
+  },
+  "movd": {
+   "rr": 135,
+   "mr": 61,
+   "rm": 255
+  },
+  "mulps": {
+   "rr": 450,
+   "rm": 58
+  },
+  "movss": {
+   "rm": 243,
+   "mr": 72,
+   "rr": 25
+  },
+  "addps": {
+   "rr": 268,
+   "rm": 70
+  },
+  "movlps": {
+   "mr": 59,
+   "rm": 98
+  },
+  "movhps": {
+   "mr": 42,
+   "rm": 103
+  },
+  "movhlps": {
+   "rr": 29
+  },
+  "setb": {
+   "m": 1,
+   "r": 1
+  },
+  "bndstx": {
+   "mr": 1
+  },
+  "prefetchw": {
+   "m": 1
+  },
+  "fcmovb": {
+   "rr": 1
+  },
+  "lock or": {
+   "rm": 2
+  },
+  "subps": {
+   "rr": 93,
+   "rm": 4
+  },
+  "fidivr": {
+   "m": 1
+  },
+  "ffree": {
+   "r": 16
+  },
+  "ficomp": {
+   "m": 1
+  },
+  "punpcklbw": {
+   "rm": 7,
+   "rr": 9
+  },
+  "invd": {
+   "": 1
+  },
+  "sysret": {
+   "": 1
+  },
+  "setp": {
+   "m": 1
+  },
+  "fcmovbe": {
+   "rr": 1
+  },
+  "fsincos": {
+   "": 12
+  },
+  "movq": {
+   "rm": 994,
+   "rr": 869,
+   "mr": 730
+  },
+  "pxor": {
+   "rr": 96,
+   "rm": 68
+  },
+  "punpckhbw": {
+   "rm": 4
+  },
+  "paddw": {
+   "rr": 73,
+   "rm": 2
+  },
+  "psraw": {
+   "ri": 2
+  },
+  "xorps": {
+   "rr": 52,
+   "rm": 12
+  },
+  "mulss": {
+   "rr": 127,
+   "rm": 14
+  },
+  "addss": {
+   "rr": 46,
+   "rm": 3
+  },
+  "comiss": {
+   "rr": 10,
+   "rm": 2
+  },
+  "rsqrtss": {
+   "rr": 14
+  },
+  "subss": {
+   "rr": 26
+  },
+  "rcpss": {
+   "rr": 6
+  },
+  "unpcklps": {
+   "rr": 12,
+   "rm": 1
+  },
+  "unpckhps": {
+   "rr": 4
+  },
+  "andps": {
+   "rm": 43,
+   "rr": 26
+  },
+  "cmove": {
+   "rr": 2
+  },
+  "cmova": {
+   "rr": 2
+  },
+  "cmovae": {
+   "rr": 2
+  },
+  "cmpltss": {
+   "rr": 1
+  },
+  "punpckhdq": {
+   "rr": 568,
+   "rm": 6
+  },
+  "punpckldq": {
+   "rr": 526,
+   "rm": 26
+  },
+  "pfmul": {
+   "rr": 858,
+   "rm": 521
+  },
+  "pfadd": {
+   "rr": 732,
+   "rm": 28
+  },
+  "pfsub": {
+   "rr": 153,
+   "rm": 5
+  },
+  "pfacc": {
+   "rr": 120
+  },
+  "femms": {
+   "": 136
+  },
+  "pfrsqrt": {
+   "rr": 27
+  },
+  "pfcmpgt": {
+   "rm": 13,
+   "rr": 4
+  },
+  "pfrsqit1": {
+   "rr": 27
+  },
+  "pand": {
+   "rr": 67,
+   "rm": 34
+  },
+  "pfrcpit2": {
+   "rr": 58
+  },
+  "pfcmpge": {
+   "rr": 11,
+   "rm": 14
+  },
+  "pfsubr": {
+   "rr": 15,
+   "rm": 19
+  },
+  "packsswb": {
+   "rr": 2
+  },
+  "pmovmskb": {
+   "rr": 8
+  },
+  "psrlq": {
+   "ri": 102
+  },
+  "pfrcp": {
+   "rr": 33
+  },
+  "pfrcpit1": {
+   "rr": 31
+  },
+  "psllq": {
+   "ri": 15,
+   "rr": 5
+  },
+  "pswapd": {
+   "rr": 19
+  },
+  "pfpnacc": {
+   "rr": 9
+  },
+  "pfnacc": {
+   "rr": 7
+  },
+  "pfcmpeq": {
+   "rr": 3
+  },
+  "pi2fd": {
+   "rr": 17
+  },
+  "por": {
+   "rm": 3,
+   "rr": 23
+  },
+  "psubsw": {
+   "rm": 6
+  },
+  "punpcklwd": {
+   "rr": 37,
+   "rm": 22
+  },
+  "pmaddwd": {
+   "rm": 27,
+   "rr": 66
+  },
+  "psllw": {
+   "ri": 3
+  },
+  "punpckhwd": {
+   "rr": 36,
+   "rm": 22
+  },
+  "paddd": {
+   "rr": 59,
+   "rm": 31
+  },
+  "psrad": {
+   "ri": 81
+  },
+  "andnps": {
+   "rr": 15
+  },
+  "cmpleps": {
+   "rr": 2,
+   "rm": 2
+  },
+  "movmskps": {
+   "rr": 5
+  },
+  "cmpltps": {
+   "rm": 3,
+   "rr": 1
+  },
+  "orps": {
+   "rr": 26,
+   "rm": 2
+  },
+  "cvtpi2ps": {
+   "rr": 2
+  },
+  "movlhps": {
+   "rr": 1
+  },
+  "pslld": {
+   "ri": 22
+  },
+  "cmpneqps": {
+   "rr": 4
+  },
+  "cmpnleps": {
+   "rm": 4,
+   "rr": 1
+  },
+  "cvtps2pd": {
+   "rr": 3
+  },
+  "movapd": {
+   "mr": 6,
+   "rm": 12,
+   "rr": 1
+  },
+  "mulpd": {
+   "rm": 4,
+   "rr": 16
+  },
+  "subpd": {
+   "rm": 2,
+   "rr": 1
+  },
+  "addpd": {
+   "rr": 5,
+   "rm": 2
+  },
+  "andpd": {
+   "rm": 5,
+   "rr": 12
+  },
+  "cvtpd2ps": {
+   "rr": 2
+  },
+  "cmpnltps": {
+   "rm": 2
+  },
+  "psubd": {
+   "rr": 23,
+   "rm": 4
+  },
+  "pcmpgtd": {
+   "rr": 8
+  },
+  "pfmin": {
+   "rr": 2
+  },
+  "pandn": {
+   "rr": 13
+  },
+  "pfmax": {
+   "rr": 2
+  },
+  "psrld": {
+   "ri": 5
+  },
+  "pcmpeqd": {
+   "rr": 10
+  },
+  "pf2id": {
+   "rr": 10
+  },
+  "pmullw": {
+   "rr": 8,
+   "rm": 16
+  },
+  "psubw": {
+   "rr": 62
+  },
+  "psrlw": {
+   "ri": 16
+  },
+  "stmxcsr": {
+   "m": 2
+  },
+  "movlpd": {
+   "rm": 47,
+   "mr": 6
+  },
+  "pextrw": {
+   "rri": 19
+  },
+  "orpd": {
+   "rr": 4,
+   "rm": 1
+  },
+  "mulsd": {
+   "rm": 8,
+   "rr": 31
+  },
+  "psubq": {
+   "rr": 1
+  },
+  "cvtdq2pd": {
+   "rr": 1
+  },
+  "addsd": {
+   "rr": 33,
+   "rm": 2
+  },
+  "subsd": {
+   "rr": 18,
+   "rm": 2
+  },
+  "unpcklpd": {
+   "rr": 3
+  },
+  "xorpd": {
+   "rr": 8
+  },
+  "pinsrw": {
+   "rri": 5
+  },
+  "cvtsd2si": {
+   "rr": 1
+  },
+  "pshufd": {
+   "rri": 10
+  },
+  "pmaxsw": {
+   "rr": 1
+  },
+  "divsd": {
+   "rr": 1
+  }
+ }
+}

@@ -1,0 +1,41 @@
+NOTICE
+======
+
+This repository is an unofficial, non-commercial research/experiment project:
+a static-recompilation and Android port experiment for the 2002 PC game
+Enclave.  It is not a release, and the port is not yet playable or completable
+(see README.md and STATUS.md).
+
+1. No game code or assets are included.
+
+   This repository contains only original source code written for this project,
+   configuration values and facts about the game's executables (module load
+   addresses, function boundaries, import names, HLE hook points, data-format
+   descriptions), documentation, and third-party code listed in
+   THIRD_PARTY_NOTICES.md.
+
+   It does NOT contain the game's executables or libraries (Enclave.exe,
+   MSystem.dll, MCCDyn.dll, MXR.dll, GameClasses.dll, GameWorld.dll, RndrGL.dll,
+   RndrD3D8.dll, binkw32.dll, ...), game data (Sbz1/, *.xtc, *.xwc, *.xrg, *.xmd,
+   *.xw, *.xsu, *.bik, ...), recompiled/translated output generated from the
+   game's executable (out_gen/, out_host/, out_arm64/), APKs, movies, audio,
+   save games, or keys.
+
+   You need your own legally obtained copy of Enclave to build or use anything
+   here.
+
+2. Enclave is the property of its respective rights holders (Starbreeze
+   Studios and successors/rights holders).  This project is not affiliated
+   with, endorsed by, or sponsored by them.
+
+3. Do not open issues or pull requests containing game files, recompiled
+   output, extracted assets, APKs, or links to where to download the game.
+   Such content will be removed.  Please buy the game.
+
+4. Original code in this repository is licensed under the MIT License (see
+   LICENSE).  Third-party components remain under their own licenses (see
+   THIRD_PARTY_NOTICES.md).  A GPL-3.0 alternative for the project's own code
+   is provided in LICENSE-GPL-3.0.txt; see README.md for how to switch.
+
+5. The screenshots that appear in the project's development notes are not
+   part of this repository.  No images of game content are included here.

@@ -1,0 +1,7 @@
+# Keep line endings consistent for a Windows-authored code base viewed anywhere.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary

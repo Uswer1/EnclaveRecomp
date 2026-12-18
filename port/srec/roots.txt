@@ -1,0 +1,5 @@
+# Extra code roots the static scans cannot find (module, hex RVA).
+# Each line is decoded and becomes a block; keep the reason as a comment.
+binkw32.dll 0x11c83   # reached from binkw32's own computed jump (BinkSetSoundSystem)
+Enclave.exe 0x63104   # reached from a computed jump during the device run (TRAP at 0x463104)
+MCCDyn.dll 0xc59c   # computed jump during host run (TRAP at 0x1200c59c)

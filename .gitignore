@@ -1,0 +1,108 @@
+# ---------------------------------------------------------------------------
+# public_release/.gitignore — never commit game files, derived output or
+# local build/device artifacts.  Run `python make_repo.py --check` before push.
+# ---------------------------------------------------------------------------
+
+# --- Your own legally obtained copy of Enclave (keep it in the repo root) ---
+/Enclave.exe
+/*.dll
+/Sbz1/
+/setup*.cab
+/setup.exe
+/unins000.*
+/Config.mpp
+/options.cfg
+/Options.cfg
+/Environment.cfg
+/win32_registry.ini
+/autorun.inf
+/runcheck.txt
+/RunCheck.txt
+/D3D/
+/GL/
+/LanguageSelector/
+/RenderSelector/
+/Redist/
+/MCCDyn.dll
+/MSystem.dll
+/MXR.dll
+/RndrD3D8.dll
+/RndrGL.dll
+/binkw32.dll
+
+# --- Game data / media, wherever it is placed ------------------------------
+*.xtc
+*.xwc
+*.xrg
+*.xmd
+*.xw
+*.xsu
+*.xsa
+*.xtx
+*.xfc
+*.xdf
+*.bik
+*.bkv
+*.mpp
+*.cab
+*.bik
+*.wav
+*.mp3
+*.ogg
+
+# --- Generated output (derived from the game's executable) -----------------
+/port/srec/out_host/
+/port/srec/out_arm64/
+/port/srec/out_gen/
+/port/srec/out/
+/port/srec/work/
+/port/work/
+/port/toolchain/
+/port/stage/
+/port/downloads/
+/port/logs/
+/port/rendertest/
+/port/apk/build/
+/port/apk/out/
+/port/video/data/
+/port/video/build/
+/port/video/work/
+/port/video/tools/ffmpeg/
+/port/audio/build/
+/port/audio/test/output/
+/port/video/test/output/
+/port/gles/build/
+/port/com/test/build/
+/port/extthunk/build/
+/port/seh/build/
+/port/win32/build/
+/port/formats/out/
+
+# --- Binaries / objects / toolchain artifacts ------------------------------
+**/__pycache__/
+*.pyc
+*.obj
+*.o
+*.a
+*.so
+*.lib
+*.exe
+*.apk
+*.dex
+*.class
+*.keystore
+*.jks
+*.pdb
+*.log
+*.ts
+
+# --- Local test output / device captures -----------------------------------
+/scripts/devshots/
+/devshots/
+/screenshots/
+
+# --- Editors / OS ----------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

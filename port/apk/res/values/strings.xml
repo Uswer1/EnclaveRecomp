@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application label.  Declared as a resource (rather than inlined in the
+         manifest) so that `aapt2 compile` has real input and the build follows
+         the compile -> link pipeline instead of a manifest-only link. -->
+    <string name="app_name">Enclave</string>
+</resources>
